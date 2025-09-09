@@ -1,33 +1,38 @@
-// import B1 from './components/b1/b1'
+// import Btn from "./components/b1"
 
-// import Square from "./components/b2/b2"
+// import InputGroup from "./components/b2"
 
-// import Cirle from "./components/b3/b3"
+// import Cart from "./components/b3"
 
-// import Button from "./components/b4/b4"
+// import B4 from "./components/b4"
 
-// import Position from "./components/b5/b5"
+// import B5 from "./components/b5"  
 
-// import Overflow from "./components/b6/b6"
+// import B6 from "./components/b6"
 
-// import B7 from "./components/b7/b7"
+// import B7 from "./components/b7"
+
+// import B8 from "./components/b8"
 
 function App() {
   return (
     <>
-      {/* <B1 /> */}
+      {/* <Btn /> */}
 
-      {/* <Square /> */}
+      {/* <InputGroup /> */}
 
-      {/* <Cirle /> */}
+      {/* <Cart /> */}
 
-      {/* <Button /> */}
+      {/* <B4 /> */}
 
-      {/* <Position /> */}
+      {/* <B5 /> */}
 
-      {/* <Overflow /> */}
+      {/* <B6 /> */}
 
       {/* <B7 /> */}
+
+      {/* <B8 /> */}
+
     </>
   )
 }
